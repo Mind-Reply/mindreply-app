@@ -1,5 +1,7 @@
 # MindReply E2E Consolidation — FINAL REPORT
 
+> **Historical snapshot — superseded.** This report records a 2026-08-05 state and is not the current repository or deployment authority. The current MindReply product source is `Mind-Reply/mindreply-app` on `main`; see [CANONICAL-SOURCE.md](./CANONICAL-SOURCE.md) and [Repository Governance](./docs/REPOSITORY_GOVERNANCE.md). The migration, archive, and production-readiness claims below are historical and must not be treated as current evidence.
+
 **Execution Date:** 2026-08-05  
 **Status:** ✅ COMPLETE  
 **Canonical Repository:** `mind-reply-core`  

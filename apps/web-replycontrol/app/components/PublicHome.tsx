@@ -18,7 +18,7 @@ const secondary = [
 
 const proofline = [
   ["01", "OWNER CONTROL", "Human authority stays explicit."],
-  ["02", "EVIDENCE", "Important work leaves a reviewable trail."],
+  ["02", "EVIDENCE", "Product changes follow one canonical source and a reviewable trail."],
   ["03", "REVERSIBLE", "Release paths stay bounded and recoverable."],
 ];
 

@@ -52,6 +52,15 @@ export function PublicHome({ locale }: { locale: SupportedLocale }) {
       {proofline.map(([code, title, body]) => <article key={code}><span>{code}</span><div><b>{title}</b><p>{body}</p></div></article>)}
     </section>
 
+    <section className="mc-section" aria-labelledby="estate-title">
+      <div className="mc-section-head"><span>ORGANIZATION ESTATE</span><h2 id="estate-title">One canonical source. Every change leaves a trail.</h2></div>
+      <div className="mc-link-grid">
+        <a className="mc-link-card" href="/status"><span>01 · CANONICAL</span><b>MindReply product work is maintained in one primary repository ↗</b></a>
+        <a className="mc-link-card" href="/evidence"><span>02 · VERIFIED</span><b>Migration sources remain separate until their unique value is reviewed ↗</b></a>
+        <a className="mc-link-card" href="/operations"><span>03 · APPROVED</span><b>Cleanup stays reversible and requires explicit owner approval ↗</b></a>
+      </div>
+    </section>
+
     <MindReplyCommercialLayer locale={locale} />
 
     <section className="mc-section" id="services" aria-labelledby="services-title">

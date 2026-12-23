@@ -24,7 +24,7 @@ Internal component names remain implementation vocabulary, not primary navigatio
 - Outcome-first navigation; architecture second.
 - One primary action per high-risk state.
 - Every operational claim must map to observable evidence.
-- Failed, blocked, unknown, and pending states must be visually distinct.
+- Failed, awaiting-input, unknown, and pending states must be visually distinct.
 - Destructive or production-affecting actions require explicit confirmation and evidence.
 - Mobile-first layouts must preserve the same action hierarchy as desktop.
 - Avoid dashboard decoration that does not improve a decision or action.
@@ -34,7 +34,7 @@ Internal component names remain implementation vocabulary, not primary navigatio
 
 ### P0 — Production trust
 
-- Make deployment state explicit: `LIVE`, `BUILDING`, `FAILED`, `BLOCKED`, `UNKNOWN`.
+- Make deployment state explicit: `LIVE`, `BUILDING`, `FAILED`, `WAITING_ON_INPUT`, `UNKNOWN`.
 - Show commit/release identity beside production status.
 - Surface the exact next safe action when a deployment is failed.
 - Never present a failed deployment as available merely because a build log is empty.

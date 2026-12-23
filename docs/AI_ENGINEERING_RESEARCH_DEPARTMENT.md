@@ -1,4 +1,4 @@
-# AI Engineering & Research Department
+# Engineering Discovery & Development Department
 
 Status: READY — operating charter and implementation plan. This document defines specialist workstreams and agent-assisted operating procedures. It does not claim that human staff have been hired, agents are persistently running, external research partnerships exist, or production systems have been changed.
 
@@ -41,7 +41,7 @@ The department lead titles above describe accountability areas; they do not auto
 
 ## Research operating model
 
-Research is a first-class engineering activity, not an informal prelude. Every research assignment follows:
+Research means engineering discovery and development. It must reduce uncertainty and lead to a buildable result: a reproducible problem, validated requirement, architecture decision, prototype, code, test, infrastructure improvement or measured product outcome. A report alone does not complete an engineering research task. Every research assignment follows:
 
 1. **Intake:** record the question, decision it supports, scope, owner, deadline and constraints.
 2. **Source discovery:** prefer primary documentation, source repositories, changelogs, standards, provider status and reproducible technical evidence.

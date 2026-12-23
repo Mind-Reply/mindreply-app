@@ -27,3 +27,5 @@ If any condition is missing, stale, ambiguous, contradictory or incomplete, do n
 - Contradictory evidence, residual risk and recovery path.
 
 **Rule:** no live data → no APPROVED.
+
+**Display rule for authorization states:** do not present APPROVED as a PR, permission, payment, provider, policy, workflow or general authorization status. Keep any legacy serialized enum internal for compatibility and render it as OWNER AUTHORIZATION RECORDED or OWNER DECISION RECORDED. The word APPROVED is reserved for a roadmap goal that has actually been reached and passed all four live-evidence conditions.

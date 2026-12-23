@@ -7,7 +7,7 @@
 
 Format per target: ID | Category | Target | Evidence type | Status
 
-Status vocabulary: OPEN · IN-PROGRESS · VERIFIED · BLOCKED · DEFERRED
+Status vocabulary: OPEN · IN-PROGRESS · VERIFIED · WAITING_ON_INPUT · DEFERRED
 
 ---
 
@@ -34,11 +34,11 @@ Status vocabulary: OPEN · IN-PROGRESS · VERIFIED · BLOCKED · DEFERRED
 | 17 | Docs | A11_LIVE_EXECUTION.md records latest verified outcome | commit | OPEN |
 | 18 | Commercial | One real offer (price + CTA + Stripe or invoice path) visible | live page | OPEN |
 | 19 | Commercial | Proof strip (repo, deployment, or customer-safe metric) on homepage | live | OPEN |
-| 20 | Commercial | Founder / Trust page lists what is live / fixture / blocked / verified | public path | IN-PROGRESS |
+| 20 | Commercial | Founder / Trust page lists what is live / fixture / awaiting evidence / verified | public path | IN-PROGRESS |
 | 21 | Operator | Operator Dashboard shows last evidence URL + status of top 10 targets | public or protected | OPEN |
 | 22 | Operator | 43 targets visible, filterable by status | this file or UI | OPEN |
 | 23 | Automation | Daily pulse automation leaves evidence note | log or commit | OPEN |
-| 24 | Automation | Stuck workstreams swapped or marked BLOCKED within 24h | issue comment | OPEN |
+| 24 | Automation | Workstreams with no measurable progress are reassigned, paused, or given a named next action within 24h | issue comment | OPEN |
 | 25 | GitHub | Open P0 issues have clear next human or agent action | issue body | OPEN |
 | 26 | GitHub | No issue older than 14 days without status update | triage | OPEN |
 | 27 | Evidence | Every closed issue or PR carries a verification artifact | PR/issue | OPEN |
@@ -73,4 +73,4 @@ Status vocabulary: OPEN · IN-PROGRESS · VERIFIED · BLOCKED · DEFERRED
 
 - 2026-08-25 | Seed created and committed. Master record already VERIFIED (target 15). Next: advance targets 18–22 (commercial + Operator/Trust surfaces).
 - 2026-08-25 | SEO 01–04 VERIFIED on a11-k.space. Added canonical, robots meta, Open Graph, Twitter cards, dual JSON-LD (Organization + WebSite), noscript fallback, sitemap.xml, robots.txt Sitemap directive. Commits: 71b110f, 2923ee9, 8f3a7aa. Target 14 (security headers) already present via vercel.json. Next: commercial surfaces 18–22 + force Vercel redeploy of a11k so live HTML reflects new head tags.
-- 2026-08-25 | Founder/Trust section added to foundation.js (nav + #trust with Builder / Live / Fixture / Blocked / Verified matrix). Targets 20, 38, 39 → IN-PROGRESS. Commit a6e535c. Becomes VERIFIED once the project serving a11-k.space is redeployed and the section is visible live.
+- 2026-08-25 | Founder/Trust section added to foundation.js (nav + #trust with Builder / Live / Fixture / Awaiting evidence / Verified matrix). Targets 20, 38, 39 → IN-PROGRESS. Commit a6e535c. Becomes VERIFIED once the project serving a11-k.space is redeployed and the section is visible live.

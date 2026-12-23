@@ -57,3 +57,10 @@ Other repositories are satellites, experiments, or historical sources unless exp
 - Payment and revenue claims require provider-side transaction evidence.
 - Keep credentials out of Git; use approved secret-management systems.
 - Preserve trust-domain separation and least privilege.
+
+
+## Roadmap achievement status — mandatory
+
+Follow `governance/ROADMAP_ACHIEVEMENT_EVIDENCE.md`. **APPROVED** may be used only for a roadmap goal actually reached after **PRESENCE, MEANING, LOGIC and VERIFICATION** all pass against live, authoritative evidence. APPROVED is never permission or authorization; record authorization separately. If any evidence condition is missing or contradictory, use the factual operational status and record the gap.
+
+Authorization display rule: never present APPROVED for PR review, permission, payment, provider, policy, workflow or general authorization. Keep legacy serialized enums internal and render them as OWNER AUTHORIZATION RECORDED or OWNER DECISION RECORDED. Reserve APPROVED for roadmap goals that have actually been reached after PRESENCE, MEANING, LOGIC and VERIFICATION pass against authoritative live data.

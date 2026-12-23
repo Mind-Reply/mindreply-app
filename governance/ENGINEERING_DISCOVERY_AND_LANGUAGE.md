@@ -32,3 +32,6 @@ APPROVED is an achievement label only. Use it only after authoritative live data
 
 ## Long-horizon principles
 Irreversible in vision; reversible in execution. Preserve owner authority, provenance, privacy and rollback. Prefer replaceable modules and clear data ownership. Build around durable customer or infrastructure needs, not temporary vendor novelty. Test competitor and substitute explanations before committing to a roadmap. Keep public claims tied to observed capability.
+
+
+**Display rule for authorization states:** do not present APPROVED as a PR, permission, payment, provider, policy, workflow or general authorization status. Keep any legacy serialized enum internal for compatibility and render it as OWNER AUTHORIZATION RECORDED or OWNER DECISION RECORDED. The word APPROVED is reserved for a roadmap goal that has actually been reached and passed all four live-evidence conditions.

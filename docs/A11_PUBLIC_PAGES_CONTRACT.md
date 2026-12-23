@@ -30,7 +30,7 @@ These three pages are the minimum public surface contract. Everything else is se
 **Requirement**
 - 43 daily targets visible
 - Last evidence URL
-- Status (OPEN / IN-PROGRESS / VERIFIED / BLOCKED / DEFERRED)
+- Status (OPEN / IN-PROGRESS / VERIFIED / WAITING_ON_INPUT / DEFERRED)
 - Operational activity (last cycle note)
 
 **Implementation path**
@@ -50,7 +50,7 @@ These three pages are the minimum public surface contract. Everything else is se
 - Who built it (Angel L. Krastev / A.K., Mind-Reply / Sofia Tech Register EOOD)
 - What is live
 - What is fixture
-- What is blocked
+- What is awaiting evidence or owner action
 - What is verified
 
 **Acceptance**

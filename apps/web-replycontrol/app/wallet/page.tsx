@@ -27,7 +27,7 @@ const money = new Intl.NumberFormat("en-IE", {
 });
 
 export default function WalletPage() {
-  const supabase = useMemo(() => getSupabaseBrowserClient(), []);
+  const [supabase, setSupabase] = useState<ReturnType<typeof getSupabaseBrowserClient> | null>(null);
   const [session, setSession] = useState<Session | null>(null);
   const [user, setUser] = useState<User | null>(null);
   const [email, setEmail] = useState("");
@@ -41,7 +41,12 @@ export default function WalletPage() {
   const [magicLinkSent, setMagicLinkSent] = useState(false);
   const idempotencyKey = useRef<string | null>(null);
 
+  useEffect(() => {
+    setSupabase(getSupabaseBrowserClient());
+  }, []);
+
   const refreshWallet = useCallback(async (currentUser: User) => {
+    if (!supabase) return;
     const { data: account, error: accountError } = await supabase
       .from("wallet_accounts")
       .select("wallet_id,available_balance,locked_balance,pending_withdrawal,currency")
@@ -67,6 +72,7 @@ export default function WalletPage() {
   }, [supabase]);
 
   useEffect(() => {
+    if (!supabase) return;
     let alive = true;
     supabase.auth.getSession().then(async ({ data }) => {
       if (!alive) return;
@@ -167,12 +173,13 @@ export default function WalletPage() {
   }
 
   async function signOut() {
+    if (!supabase) return;
     setBusy(true);
     await supabase.auth.signOut();
     setBusy(false);
   }
 
-  if (loading) {
+  if (loading || !supabase) {
     return <main className={styles.page}><div className={styles.loading}>Opening your wallet…</div></main>;
   }
 

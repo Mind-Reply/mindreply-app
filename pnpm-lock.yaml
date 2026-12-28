@@ -272,6 +272,9 @@ importers:
 
   apps/web-replycontrol:
     dependencies:
+      '@supabase/supabase-js':
+        specifier: 2.120.1
+        version: 2.120.1(@opentelemetry/api@1.10.0)
       '@mind-reply/aurelia':
         specifier: workspace:*
         version: link:../../packages/aurelia

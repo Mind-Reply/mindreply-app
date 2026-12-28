@@ -116,6 +116,7 @@ export default function WalletPage() {
 
   async function sendMagicLink(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
+    if (!supabase) return;
     setBusy(true);
     setError("");
     setMessage("");
@@ -141,7 +142,7 @@ export default function WalletPage() {
     event.preventDefault();
     if (!session?.access_token || !user) return;
     const value = Number(amount);
-    if (!Number.isFinite(value) || Math.round(value * 100) !== value * 100 || value < 5 || value > 1000) {
+    if (!Number.isFinite(value) || Math.abs(value * 100 - Math.round(value * 100)) > 1e-8 || value < 5 || value > 1000) {
       setError("Choose an amount from €5.00 to €1,000.00.");
       return;
     }

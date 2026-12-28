@@ -30,7 +30,7 @@ export function PublicHome({ locale }: { locale: SupportedLocale }) {
       <div className="mc-nav-center">
         <a href="/platform">Platform</a><a href="/services">Services</a><a href="/regions">Regions</a><a href="/operations">Operations</a><a href="/evidence">Evidence</a>
       </div>
-      <div className="mc-nav-right"><span className="mc-state"><i className="mc-dot"/>OWNER CONTROL</span><a className="mc-secondary" href="/audit">Request assessment ↗</a><LocaleSwitcher locale={locale} /></div>
+      <div className="mc-nav-right"><span className="mc-state"><i className="mc-dot"/>OWNER CONTROL</span><a className="mc-secondary" href="/wallet">Wallet ↗</a><a className="mc-secondary" href="/audit">Request assessment ↗</a><LocaleSwitcher locale={locale} /></div>
     </nav>
 
     <section className="mc-hero" id="top" aria-labelledby="hero-title">

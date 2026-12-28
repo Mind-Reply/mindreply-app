@@ -82,8 +82,11 @@ export default function WalletPage() {
       if (data.session?.user) {
         try {
           await refreshWallet(data.session.user);
-          if (new URLSearchParams(window.location.search).get("wallet_topup") === "success") {
+          const returnState = new URLSearchParams(window.location.search).get("wallet_topup");
+          if (returnState === "success") {
             setMessage("Payment return received. Wallet balance refreshes after Stripe confirms the payment.");
+          } else if (returnState === "cancelled") {
+            setMessage("Checkout was cancelled. No wallet funds were added.");
           }
         } catch (e) {
           setError(e instanceof Error ? e.message : "Could not load wallet");

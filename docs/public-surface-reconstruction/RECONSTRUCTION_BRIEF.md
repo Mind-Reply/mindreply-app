@@ -27,6 +27,16 @@ Search-indexed public pages currently describe different product stories:
 
 The public homepage and product subdomain do not currently read as one consistent commercial journey. Search-indexed content is useful for discovery but is not a substitute for a fresh browser/runtime crawl of every route.
 
+### Additional route-ownership discrepancy found in Git
+
+- Root `package.json` runs `next dev` / `next build` from the repository root.
+- Root `app/page.tsx` imports the nested `PublicHome` component from `apps/web-replycontrol`, but the root App Router does not contain matching root route files for `/pricing`, `/contact` or `/audit`.
+- The nested `apps/web-replycontrol/app/pricing/page.tsx`, `contact/page.tsx`, `audit/page.tsx` and `services/page.tsx` exist, but their existence alone does not make them routes in the root Next.js app.
+- Root `app/services/page.tsx` is a separate microservice/status catalogue, while nested `apps/web-replycontrol/app/services/page.tsx` is an eight-capability commercial services page. The same route path has two different implementations depending on app root.
+- Root `next.config.ts` rewrites `/sitemap.xml` and `/robots.txt` to `/api/sitemap` and `/api/robots`; nested app `sitemap.ts` and `robots.ts` are not proof those handlers are serving the current public domain.
+
+This is a release-critical architecture question: establish which project root is actually deployed for each public hostname before moving routes, adding redirects or claiming the visitor journey works.
+
 ## 3. Reconstruction objective
 
 Create one coherent, premium, human-first public experience that makes these points immediately clear:

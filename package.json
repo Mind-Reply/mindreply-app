@@ -93,8 +93,8 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.9",
-    "@playwright/test": "^1.65.1",
+    "@biomejs/biome": "2.6.12",
+    "@playwright/test": "^1.66.1",
     "@tailwindcss/postcss": "^4.3.5",
     "@tailwindcss/typography": "^0.5.20",
     "@types/d3-scale": "^4.0.9",
@@ -106,12 +106,12 @@
     "babel-plugin-react-compiler": "^1.0.0",
     "drizzle-kit": "^0.31.11",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.3",
+    "lint-staged": "^17.7.1",
     "postcss": "^8",
     "tailwindcss": "^4.3.5",
-    "tsx": "^4.23.15",
-    "typescript": "5.9.3",
-    "ultracite": "^8.3.1"
+    "tsx": "^4.23.18",
+    "typescript": "7.1.2",
+    "ultracite": "^8.4.2"
   },
   "lint-staged": {
     "*": "corepack pnpm run fix --"
